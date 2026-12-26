@@ -1,0 +1,1050 @@
+{
+  "engine": "BW-MAT-PRISM",
+  "benchmark": "matbench_v0.1",
+  "date_utc": "2026-12-26T04:02:25Z",
+  "tabicl_initial_device": "cuda",
+  "tasks": {
+    "matbench_steels": {
+      "task_name": "matbench_steels",
+      "task_type": "regression",
+      "n_samples": 312,
+      "n_features_stateless": 422,
+      "use_hurdle": false,
+      "arms": [
+        "TabICL2",
+        "MaternLaplacian_KRR",
+        "CatBoost",
+        "LightGBM",
+        "XGBoost",
+        "ExtraTrees_QRF"
+      ],
+      "fold_overlaps": [
+        {
+          "fold": 0,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 1,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 2,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 3,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 4,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        }
+      ],
+      "op16_shuffled_null_5seed_fold0": 243.75833652482848,
+      "official_matbench_scores": {
+        "mae": {
+          "mean": 77.76171073795344,
+          "max": 87.7523053802111,
+          "min": 63.126603668288105,
+          "std": 8.534570387235181
+        },
+        "rmse": {
+          "mean": 114.02314115287103,
+          "max": 134.51852917346963,
+          "min": 87.6525096564334,
+          "std": 16.518248269575334
+        },
+        "mape": {
+          "mean": 0.05599784710546081,
+          "max": 0.06225852289748234,
+          "min": 0.045810343657697136,
+          "std": 0.005844581700088248
+        },
+        "max_error": {
+          "mean": 435.2629049798611,
+          "max": 632.3348434498298,
+          "min": 299.7615037980495,
+          "std": 108.60609771065762
+        }
+      },
+      "prism_5fold_mean": 77.76171073795344,
+      "prism_5fold_std": 8.534570387235181,
+      "prism_per_fold": [
+        87.7523053802111,
+        63.126603668288105,
+        74.94992885402105,
+        84.18168240827997,
+        78.7980333789669
+      ],
+      "prism_ba_5fold_mean": null,
+      "arm_5fold_scores": {
+        "TabICL2": {
+          "mean": 79.33672174144144,
+          "std": 8.751688314271654,
+          "per_fold": [
+            87.95875806051585,
+            64.50405970982143,
+            74.30052411479338,
+            84.91505363218246,
+            85.00521318989414
+          ]
+        },
+        "MaternLaplacian_KRR": {
+          "mean": 86.62915936048836,
+          "std": 12.892601890894614,
+          "per_fold": [
+            108.14920641107234,
+            68.4320308866982,
+            80.82006485824567,
+            87.9493626018452,
+            87.79513204458037
+          ]
+        },
+        "CatBoost": {
+          "mean": 88.72061832747299,
+          "std": 11.426858301781579,
+          "per_fold": [
+            101.78787089234149,
+            72.3619554615415,
+            90.36912291882541,
+            99.79973602176653,
+            79.28440634289007
+          ]
+        },
+        "LightGBM": {
+          "mean": 88.87573633615479,
+          "std": 10.849547604231155,
+          "per_fold": [
+            103.58477081030735,
+            71.49672943120648,
+            90.20366209010639,
+            95.35683318826491,
+            83.73668616088885
+          ]
+        },
+        "XGBoost": {
+          "mean": 95.82184280668965,
+          "std": 11.764070608943825,
+          "per_fold": [
+            105.12472563244047,
+            76.25600624689983,
+            94.98184932585684,
+            110.32479366179437,
+            92.42183916645664
+          ]
+        },
+        "ExtraTrees_QRF": {
+          "mean": 79.75304026967058,
+          "std": 7.79362512336569,
+          "per_fold": [
+            85.6648089947088,
+            67.28767407407419,
+            81.37510967741953,
+            89.23939919354812,
+            75.19820940860221
+          ]
+        }
+      },
+      "fold_simplex_weights": [
+        {
+          "TabICL2": 0.9764821663833251,
+          "MaternLaplacian_KRR": 6.036308214584629e-32,
+          "CatBoost": 3.900513659065607e-27,
+          "LightGBM": 4.123114848684753e-28,
+          "XGBoost": 2.105444067442887e-15,
+          "ExtraTrees_QRF": 0.023517833616672777
+        },
+        {
+          "TabICL2": 0.6514522902680646,
+          "MaternLaplacian_KRR": 0.1336826756886342,
+          "CatBoost": 5.653118644137693e-109,
+          "LightGBM": 1.940038917917071e-15,
+          "XGBoost": 8.664752960955738e-116,
+          "ExtraTrees_QRF": 0.2148650340432993
+        },
+        {
+          "TabICL2": 0.13347438367121478,
+          "MaternLaplacian_KRR": 0.26067912254099285,
+          "CatBoost": 0.004347719417281104,
+          "LightGBM": 1.5293932262354512e-21,
+          "XGBoost": 4.339202564728344e-39,
+          "ExtraTrees_QRF": 0.6014987743705112
+        },
+        {
+          "TabICL2": 0.42050986219169867,
+          "MaternLaplacian_KRR": 0.2542795016283411,
+          "CatBoost": 8.025400906334131e-15,
+          "LightGBM": 1.450281747878047e-128,
+          "XGBoost": 1.1562564385123829e-59,
+          "ExtraTrees_QRF": 0.3252106361799521
+        },
+        {
+          "TabICL2": 0.5989657504600792,
+          "MaternLaplacian_KRR": 0.12133479731959375,
+          "CatBoost": 8.038401138455291e-11,
+          "LightGBM": 1.325044141496176e-22,
+          "XGBoost": 8.289107622554723e-13,
+          "ExtraTrees_QRF": 0.27969945213911407
+        }
+      ],
+      "paired_wilcoxon_vs_arms": {
+        "TabICL2": {
+          "wins": 178,
+          "ties": 0,
+          "losses": 134,
+          "mean_loss_delta": 1.5699914096254137,
+          "wilcoxon_p_two_sided": 0.037011661435202875
+        },
+        "MaternLaplacian_KRR": {
+          "wins": 166,
+          "ties": 0,
+          "losses": 146,
+          "mean_loss_delta": 8.892985260368919,
+          "wilcoxon_p_two_sided": 0.020332242252989685
+        },
+        "CatBoost": {
+          "wins": 166,
+          "ties": 0,
+          "losses": 146,
+          "mean_loss_delta": 10.963244455309148,
+          "wilcoxon_p_two_sided": 0.009568248443864726
+        },
+        "LightGBM": {
+          "wins": 172,
+          "ties": 0,
+          "losses": 140,
+          "mean_loss_delta": 11.120354252036668,
+          "wilcoxon_p_two_sided": 0.004756619441545452
+        },
+        "XGBoost": {
+          "wins": 187,
+          "ties": 0,
+          "losses": 125,
+          "mean_loss_delta": 18.04212424403547,
+          "wilcoxon_p_two_sided": 1.979305567189234e-05
+        },
+        "ExtraTrees_QRF": {
+          "wins": 164,
+          "ties": 0,
+          "losses": 148,
+          "mean_loss_delta": 1.9852106693993705,
+          "wilcoxon_p_two_sided": 0.174389444274758
+        }
+      },
+      "live_leaderboard_ref": {
+        "metric": "mae",
+        "higher_better": false,
+        "live_1": [
+          "Atomic-AffQRF",
+          75.5426
+        ],
+        "live_2": [
+          "TabPFN-HYD",
+          76.5947
+        ],
+        "live_3": [
+          "TPOT-Mat",
+          79.9468
+        ],
+        "live_4": [
+          "XStack",
+          80.2043
+        ]
+      },
+      "elapsed_sec": 712.69
+    },
+    "matbench_expt_gap": {
+      "task_name": "matbench_expt_gap",
+      "task_type": "regression",
+      "n_samples": 4604,
+      "n_features_stateless": 422,
+      "use_hurdle": true,
+      "arms": [
+        "TabICL2",
+        "MaternLaplacian_KRR",
+        "CatBoost",
+        "LightGBM",
+        "XGBoost",
+        "ExtraTrees_QRF",
+        "Hurdle_Prism"
+      ],
+      "fold_overlaps": [
+        {
+          "fold": 0,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 1,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 2,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 3,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 4,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        }
+      ],
+      "op16_shuffled_null_5seed_fold0": 0.9397314247181651,
+      "official_matbench_scores": {
+        "mae": {
+          "mean": 0.3099733233985852,
+          "max": 0.3520624498571159,
+          "min": 0.29023158332105853,
+          "std": 0.0219135206086313
+        },
+        "rmse": {
+          "mean": 0.7651256157206505,
+          "max": 0.9118315513724827,
+          "min": 0.6987746517073361,
+          "std": 0.07749563937470726
+        },
+        "mape": {
+          "mean": 0.3299674127438368,
+          "max": 0.38060806512213896,
+          "min": 0.2732304645828379,
+          "std": 0.04211084752341421
+        },
+        "max_error": {
+          "mean": 7.084221721066652,
+          "max": 9.80042849232171,
+          "min": 6.198711379284797,
+          "std": 1.3709087236561988
+        }
+      },
+      "prism_5fold_mean": 0.3099733233985852,
+      "prism_5fold_std": 0.0219135206086313,
+      "prism_per_fold": [
+        0.2961370002803117,
+        0.3032562756054445,
+        0.3520624498571159,
+        0.29023158332105853,
+        0.3081793079289954
+      ],
+      "prism_ba_5fold_mean": null,
+      "arm_5fold_scores": {
+        "TabICL2": {
+          "mean": 0.3653528119244216,
+          "std": 0.023185262957532628,
+          "per_fold": [
+            0.35330398586676004,
+            0.3580511451476145,
+            0.4101335255090084,
+            0.3436757494149865,
+            0.3615996536837384
+          ]
+        },
+        "MaternLaplacian_KRR": {
+          "mean": 0.3834863462442689,
+          "std": 0.0232811714654054,
+          "per_fold": [
+            0.37359050641163605,
+            0.36842119564295767,
+            0.4230645559606457,
+            0.35731093929606556,
+            0.39504453391003935
+          ]
+        },
+        "CatBoost": {
+          "mean": 0.4103971754779089,
+          "std": 0.020503763812491884,
+          "per_fold": [
+            0.4016836746954884,
+            0.4066649120601926,
+            0.4504711238769734,
+            0.3930768642657846,
+            0.40008930249110564
+          ]
+        },
+        "LightGBM": {
+          "mean": 0.3945957304833714,
+          "std": 0.017791525048234596,
+          "per_fold": [
+            0.37824284872720815,
+            0.39049505262116846,
+            0.42910629112772997,
+            0.3896506264927455,
+            0.3854838334480048
+          ]
+        },
+        "XGBoost": {
+          "mean": 0.373589571910776,
+          "std": 0.021565972003036494,
+          "per_fold": [
+            0.3577693900670691,
+            0.3686450305473957,
+            0.41375890953089056,
+            0.3527319098417142,
+            0.3750426195668104
+          ]
+        },
+        "ExtraTrees_QRF": {
+          "mean": 0.3203313224929919,
+          "std": 0.018887523769743498,
+          "per_fold": [
+            0.32627830774003413,
+            0.32360734708650013,
+            0.3510041492166899,
+            0.29970053771780153,
+            0.30106627070393377
+          ]
+        },
+        "Hurdle_Prism": {
+          "mean": 0.31649178461057836,
+          "std": 0.02590969504136176,
+          "per_fold": [
+            0.2952942977477208,
+            0.3033239224902845,
+            0.36557620302931815,
+            0.29873441815893254,
+            0.31953008162663604
+          ]
+        }
+      },
+      "fold_simplex_weights": [
+        {
+          "TabICL2": 1.295507051056649e-18,
+          "MaternLaplacian_KRR": 1.9504760744840586e-135,
+          "CatBoost": 4.533774633488321e-92,
+          "LightGBM": 9.564462650373656e-276,
+          "XGBoost": 1.8551537848017935e-16,
+          "ExtraTrees_QRF": 0.38660698939343247,
+          "Hurdle_Prism": 0.6133930106065674
+        },
+        {
+          "TabICL2": 2.910962639541057e-37,
+          "MaternLaplacian_KRR": 7.718608202222417e-16,
+          "CatBoost": 1.3353129504928438e-40,
+          "LightGBM": 1.920074258787656e-44,
+          "XGBoost": 7.21799965044872e-24,
+          "ExtraTrees_QRF": 0.31103083253399866,
+          "Hurdle_Prism": 0.6889691674660006
+        },
+        {
+          "TabICL2": 3.2235233160460485e-18,
+          "MaternLaplacian_KRR": 5.72882559454738e-17,
+          "CatBoost": 2.241797067227079e-16,
+          "LightGBM": 3.0434597193780284e-39,
+          "XGBoost": 4.1633137075795376e-26,
+          "ExtraTrees_QRF": 0.3980737247266396,
+          "Hurdle_Prism": 0.6019262752733602
+        },
+        {
+          "TabICL2": 2.2909125620783538e-15,
+          "MaternLaplacian_KRR": 7.034365985448617e-276,
+          "CatBoost": 3.5508707875981085e-28,
+          "LightGBM": 0.0,
+          "XGBoost": 0.0,
+          "ExtraTrees_QRF": 0.3969787599614351,
+          "Hurdle_Prism": 0.6030212400385627
+        },
+        {
+          "TabICL2": 6.335146504307141e-88,
+          "MaternLaplacian_KRR": 1.8732560884994253e-84,
+          "CatBoost": 2.567519733483031e-24,
+          "LightGBM": 2.7793129206140484e-98,
+          "XGBoost": 6.652575811456237e-16,
+          "ExtraTrees_QRF": 0.2464919090509445,
+          "Hurdle_Prism": 0.7535080909490548
+        }
+      ],
+      "paired_wilcoxon_vs_arms": {
+        "TabICL2": {
+          "wins": 3126,
+          "ties": 60,
+          "losses": 1418,
+          "mean_loss_delta": 0.05537991405641218,
+          "wilcoxon_p_two_sided": 1.411872975628831e-77
+        },
+        "MaternLaplacian_KRR": {
+          "wins": 2553,
+          "ties": 219,
+          "losses": 1832,
+          "mean_loss_delta": 0.0735101227146812,
+          "wilcoxon_p_two_sided": 7.438245470690185e-77
+        },
+        "CatBoost": {
+          "wins": 2698,
+          "ties": 196,
+          "losses": 1710,
+          "mean_loss_delta": 0.10042570130988784,
+          "wilcoxon_p_two_sided": 1.397616779985905e-101
+        },
+        "LightGBM": {
+          "wins": 2603,
+          "ties": 230,
+          "losses": 1771,
+          "mean_loss_delta": 0.08462399654646426,
+          "wilcoxon_p_two_sided": 4.329540567079635e-76
+        },
+        "XGBoost": {
+          "wins": 2620,
+          "ties": 239,
+          "losses": 1745,
+          "mean_loss_delta": 0.06361554324218086,
+          "wilcoxon_p_two_sided": 4.811210420495449e-69
+        },
+        "ExtraTrees_QRF": {
+          "wins": 2968,
+          "ties": 404,
+          "losses": 1232,
+          "mean_loss_delta": 0.010361793845996514,
+          "wilcoxon_p_two_sided": 3.4191837572999815e-58
+        },
+        "Hurdle_Prism": {
+          "wins": 1448,
+          "ties": 404,
+          "losses": 2752,
+          "mean_loss_delta": 0.006517411621965911,
+          "wilcoxon_p_two_sided": 3.414263880442689e-17
+        }
+      },
+      "live_leaderboard_ref": {
+        "metric": "mae",
+        "higher_better": false,
+        "live_1": [
+          "XStack",
+          0.2773
+        ],
+        "live_2": [
+          "Darwin",
+          0.2865
+        ],
+        "live_3": [
+          "ChemGapLGBM",
+          0.287
+        ],
+        "live_4": [
+          "TabPFN-HYD-Universal-FT",
+          0.3171
+        ]
+      },
+      "elapsed_sec": 13146.39
+    },
+    "matbench_expt_is_metal": {
+      "task_name": "matbench_expt_is_metal",
+      "task_type": "classification",
+      "n_samples": 4921,
+      "n_features_stateless": 422,
+      "use_hurdle": false,
+      "arms": [
+        "TabICL2",
+        "MaternLaplacian_KRR",
+        "CatBoost",
+        "LightGBM",
+        "XGBoost",
+        "ExtraTrees_QRF"
+      ],
+      "fold_overlaps": [
+        {
+          "fold": 0,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 1,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 2,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 3,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 4,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        }
+      ],
+      "op16_shuffled_null_5seed_fold0": 0.492936830561442,
+      "official_matbench_scores": {
+        "accuracy": {
+          "mean": 0.9284701415542074,
+          "max": 0.9308943089430894,
+          "min": 0.9247967479674797,
+          "std": 0.0022710795779878807
+        },
+        "balanced_accuracy": {
+          "mean": 0.9284401722957378,
+          "max": 0.9309179542262249,
+          "min": 0.924812030075188,
+          "std": 0.0022645602907358274
+        },
+        "f1": {
+          "mean": 0.9275952891837485,
+          "max": 0.9310344827586207,
+          "min": 0.9247967479674797,
+          "std": 0.0023504633474484816
+        },
+        "rocauc": {
+          "mean": 0.979602688936257,
+          "max": 0.982438238453276,
+          "min": 0.9770222258944063,
+          "std": 0.002047413301473573
+        }
+      },
+      "prism_5fold_mean": 0.979602688936257,
+      "prism_5fold_std": 0.002047413301473573,
+      "prism_per_fold": [
+        0.9815092721620753,
+        0.978141783029001,
+        0.9789019251425266,
+        0.982438238453276,
+        0.9770222258944063
+      ],
+      "prism_ba_5fold_mean": 0.9284401722957378,
+      "arm_5fold_scores": {
+        "TabICL2": {
+          "mean": 0.9751899429758792,
+          "std": 0.003715869329060114,
+          "per_fold": [
+            0.9789716929013745,
+            0.9747128811038586,
+            0.9709927290754358,
+            0.9799078740808064,
+            0.9713645377179211
+          ]
+        },
+        "MaternLaplacian_KRR": {
+          "mean": 0.9634560214910275,
+          "std": 0.0029370629422176098,
+          "per_fold": [
+            0.9659457275493293,
+            0.9631248450797323,
+            0.967061885482938,
+            0.9624721143518135,
+            0.9586755349913244
+          ]
+        },
+        "CatBoost": {
+          "mean": 0.9778338490751397,
+          "std": 0.002394632953956041,
+          "per_fold": [
+            0.979134543235733,
+            0.9772205238370651,
+            0.9786953647855903,
+            0.980570932826572,
+            0.9735478806907378
+          ]
+        },
+        "LightGBM": {
+          "mean": 0.9781647663394292,
+          "std": 0.0018375068292738122,
+          "per_fold": [
+            0.9801281364149838,
+            0.9762703461951582,
+            0.979348095513509,
+            0.9794431132776997,
+            0.9756341402957944
+          ]
+        },
+        "XGBoost": {
+          "mean": 0.9780167176743138,
+          "std": 0.0022646447880252155,
+          "per_fold": [
+            0.980499187809725,
+            0.9758324382384532,
+            0.979769478641659,
+            0.9791745848136826,
+            0.9748078988680491
+          ]
+        },
+        "ExtraTrees_QRF": {
+          "mean": 0.9789182354175541,
+          "std": 0.0018335693067059557,
+          "per_fold": [
+            0.9792705954138048,
+            0.9797384945881187,
+            0.9763612327522101,
+            0.9816739651326117,
+            0.9775468892010246
+          ]
+        }
+      },
+      "fold_simplex_weights": [
+        {
+          "TabICL2": 0.02628796110831029,
+          "MaternLaplacian_KRR": 1.8452089539406645e-10,
+          "CatBoost": 0.08838634889123821,
+          "LightGBM": 0.011038723335556163,
+          "XGBoost": 0.2859345585655976,
+          "ExtraTrees_QRF": 0.5883524079147769
+        },
+        {
+          "TabICL2": 0.3267498766941665,
+          "MaternLaplacian_KRR": 0.0006238431944088797,
+          "CatBoost": 0.25605467683780625,
+          "LightGBM": 7.7124323339257e-05,
+          "XGBoost": 0.2726315984736352,
+          "ExtraTrees_QRF": 0.14386288047664397
+        },
+        {
+          "TabICL2": 0.01595536367234502,
+          "MaternLaplacian_KRR": 0.00020218062675822563,
+          "CatBoost": 0.011731038513834596,
+          "LightGBM": 0.0028014593575544536,
+          "XGBoost": 0.36265053722931234,
+          "ExtraTrees_QRF": 0.6066594206001954
+        },
+        {
+          "TabICL2": 0.13355620038749097,
+          "MaternLaplacian_KRR": 0.0015857194980149428,
+          "CatBoost": 0.132686721456047,
+          "LightGBM": 0.008939875334329276,
+          "XGBoost": 0.29696462756791225,
+          "ExtraTrees_QRF": 0.42626685575620543
+        },
+        {
+          "TabICL2": 0.24911677586928246,
+          "MaternLaplacian_KRR": 0.026656616768158586,
+          "CatBoost": 0.1322967915590849,
+          "LightGBM": 0.11470649311888993,
+          "XGBoost": 0.004017277007337755,
+          "ExtraTrees_QRF": 0.47320604567724656
+        }
+      ],
+      "paired_wilcoxon_vs_arms": {
+        "TabICL2": {
+          "wins": 3639,
+          "ties": 0,
+          "losses": 1282,
+          "mean_loss_delta": 0.004691151654839387,
+          "wilcoxon_p_two_sided": 3.8344222251583303e-110
+        },
+        "MaternLaplacian_KRR": {
+          "wins": 4183,
+          "ties": 0,
+          "losses": 738,
+          "mean_loss_delta": 0.02039485803384184,
+          "wilcoxon_p_two_sided": 0.0
+        },
+        "CatBoost": {
+          "wins": 2808,
+          "ties": 0,
+          "losses": 2113,
+          "mean_loss_delta": 0.0021267383241397623,
+          "wilcoxon_p_two_sided": 0.43365374268621104
+        },
+        "LightGBM": {
+          "wins": 1105,
+          "ties": 0,
+          "losses": 3816,
+          "mean_loss_delta": 0.0057378813155018575,
+          "wilcoxon_p_two_sided": 0.0
+        },
+        "XGBoost": {
+          "wins": 1442,
+          "ties": 0,
+          "losses": 3479,
+          "mean_loss_delta": 0.004391614570268289,
+          "wilcoxon_p_two_sided": 2.8603913992965243e-213
+        },
+        "ExtraTrees_QRF": {
+          "wins": 3084,
+          "ties": 0,
+          "losses": 1837,
+          "mean_loss_delta": 0.000929183211729073,
+          "wilcoxon_p_two_sided": 1.0962356746939594e-192
+        }
+      },
+      "live_leaderboard_ref": {
+        "metric": "rocauc",
+        "higher_better": true,
+        "live_1": [
+          "XStack",
+          0.985
+        ],
+        "live_2": [
+          "MODNet (v0.1.10)",
+          0.9725
+        ],
+        "live_3": [
+          "MODNet (v0.1.12)",
+          0.9725
+        ],
+        "live_4": [
+          "AlchemBERT",
+          0.9596
+        ]
+      },
+      "elapsed_sec": 2820.83
+    },
+    "matbench_glass": {
+      "task_name": "matbench_glass",
+      "task_type": "classification",
+      "n_samples": 5680,
+      "n_features_stateless": 422,
+      "use_hurdle": false,
+      "arms": [
+        "TabICL2",
+        "MaternLaplacian_KRR",
+        "CatBoost",
+        "LightGBM",
+        "XGBoost",
+        "ExtraTrees_QRF"
+      ],
+      "fold_overlaps": [
+        {
+          "fold": 0,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 1,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 2,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 3,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        },
+        {
+          "fold": 4,
+          "id_overlap": 0,
+          "formula_overlap": 0
+        }
+      ],
+      "op16_shuffled_null_5seed_fold0": 0.506122341367141,
+      "official_matbench_scores": {
+        "accuracy": {
+          "mean": 0.8985915492957746,
+          "max": 0.914612676056338,
+          "min": 0.8855633802816901,
+          "std": 0.009949909261228724
+        },
+        "balanced_accuracy": {
+          "mean": 0.8661521715385513,
+          "max": 0.8822894656557553,
+          "min": 0.8429396278008159,
+          "std": 0.014098025684051394
+        },
+        "f1": {
+          "mean": 0.9296614205500765,
+          "max": 0.941033434650456,
+          "min": 0.9214026602176542,
+          "std": 0.006766349994882212
+        },
+        "rocauc": {
+          "mean": 0.9575311766722034,
+          "max": 0.9712394963522069,
+          "min": 0.9495711912859742,
+          "std": 0.007537683762147284
+        }
+      },
+      "prism_5fold_mean": 0.9575311766722034,
+      "prism_5fold_std": 0.007537683762147284,
+      "prism_per_fold": [
+        0.9712394963522069,
+        0.9518122205775453,
+        0.9495711912859742,
+        0.9577368240660181,
+        0.9572961510792721
+      ],
+      "prism_ba_5fold_mean": 0.8661521715385513,
+      "arm_5fold_scores": {
+        "TabICL2": {
+          "mean": 0.9506404824050951,
+          "std": 0.008006768919356304,
+          "per_fold": [
+            0.9652075494438856,
+            0.9448028835832364,
+            0.9420232539745315,
+            0.9505542310256381,
+            0.9506144939981845
+          ]
+        },
+        "MaternLaplacian_KRR": {
+          "mean": 0.905516698493049,
+          "std": 0.009154339211821851,
+          "per_fold": [
+            0.9123399735596208,
+            0.9111761449023175,
+            0.8877300821459644,
+            0.910404025566566,
+            0.9059332662907764
+          ]
+        },
+        "CatBoost": {
+          "mean": 0.950043502333307,
+          "std": 0.007136064455475378,
+          "per_fold": [
+            0.963002301292264,
+            0.9455863022263402,
+            0.9418725965431651,
+            0.9498499075340016,
+            0.9499064040707638
+          ]
+        },
+        "LightGBM": {
+          "mean": 0.9534551398665929,
+          "std": 0.007037730707895147,
+          "per_fold": [
+            0.9668553650994527,
+            0.9500495286305617,
+            0.946294392153761,
+            0.951266087388843,
+            0.9528103260603458
+          ]
+        },
+        "XGBoost": {
+          "mean": 0.9530355589202382,
+          "std": 0.007300948115803631,
+          "per_fold": [
+            0.9671943443200265,
+            0.9485693193673894,
+            0.9466823350395287,
+            0.9510815320354197,
+            0.9516502638388267
+          ]
+        },
+        "ExtraTrees_QRF": {
+          "mean": 0.9571906908773158,
+          "std": 0.007154709856123434,
+          "per_fold": [
+            0.9697027905522724,
+            0.9520250241993499,
+            0.9490363574046244,
+            0.9593111942237941,
+            0.9558780880065385
+          ]
+        }
+      },
+      "fold_simplex_weights": [
+        {
+          "TabICL2": 0.5307090174855817,
+          "MaternLaplacian_KRR": 0.00033189200085001193,
+          "CatBoost": 0.12105379124652459,
+          "LightGBM": 1.511210951800819e-14,
+          "XGBoost": 0.004079442737351648,
+          "ExtraTrees_QRF": 0.3438258565296768
+        },
+        {
+          "TabICL2": 0.6554223773207597,
+          "MaternLaplacian_KRR": 3.905806930416837e-18,
+          "CatBoost": 0.06523364516650312,
+          "LightGBM": 2.0554653835263822e-10,
+          "XGBoost": 5.1785809736176335e-11,
+          "ExtraTrees_QRF": 0.2793439772554047
+        },
+        {
+          "TabICL2": 0.5643662537475903,
+          "MaternLaplacian_KRR": 0.00579694951053578,
+          "CatBoost": 0.044304606715997376,
+          "LightGBM": 6.937578754543312e-10,
+          "XGBoost": 0.03056329993046592,
+          "ExtraTrees_QRF": 0.35496888940165283
+        },
+        {
+          "TabICL2": 0.5451062487749693,
+          "MaternLaplacian_KRR": 1.537500651597545e-06,
+          "CatBoost": 0.0005088720369595545,
+          "LightGBM": 0.1428102607353462,
+          "XGBoost": 0.016117170402615143,
+          "ExtraTrees_QRF": 0.29545591054945824
+        },
+        {
+          "TabICL2": 0.5437535807235596,
+          "MaternLaplacian_KRR": 0.002008195291773116,
+          "CatBoost": 0.176146071450234,
+          "LightGBM": 0.053901148089468616,
+          "XGBoost": 0.01162548548185414,
+          "ExtraTrees_QRF": 0.2125655189631105
+        }
+      ],
+      "paired_wilcoxon_vs_arms": {
+        "TabICL2": {
+          "wins": 3502,
+          "ties": 0,
+          "losses": 2178,
+          "mean_loss_delta": 0.005295149696848732,
+          "wilcoxon_p_two_sided": 1.165727627200957e-47
+        },
+        "MaternLaplacian_KRR": {
+          "wins": 4820,
+          "ties": 0,
+          "losses": 860,
+          "mean_loss_delta": 0.03572161933210586,
+          "wilcoxon_p_two_sided": 0.0
+        },
+        "CatBoost": {
+          "wins": 3687,
+          "ties": 0,
+          "losses": 1993,
+          "mean_loss_delta": 0.004085506181891603,
+          "wilcoxon_p_two_sided": 1.865733793820929e-27
+        },
+        "LightGBM": {
+          "wins": 1686,
+          "ties": 0,
+          "losses": 3994,
+          "mean_loss_delta": 0.004630033888284115,
+          "wilcoxon_p_two_sided": 5.704425182775781e-179
+        },
+        "XGBoost": {
+          "wins": 2371,
+          "ties": 0,
+          "losses": 3309,
+          "mean_loss_delta": 0.0033657179724611427,
+          "wilcoxon_p_two_sided": 1.7937229597425827e-63
+        },
+        "ExtraTrees_QRF": {
+          "wins": 2361,
+          "ties": 0,
+          "losses": 3319,
+          "mean_loss_delta": 0.00015708759772889737,
+          "wilcoxon_p_two_sided": 0.23412938680160222
+        }
+      },
+      "live_leaderboard_ref": {
+        "metric": "rocauc",
+        "higher_better": true,
+        "live_1": [
+          "MODNet (v0.1.12)",
+          0.9899
+        ],
+        "live_2": [
+          "XStack",
+          0.9608
+        ],
+        "live_3": [
+          "CompGBM",
+          0.953
+        ],
+        "live_4": [
+          "MODNet (v0.1.10)",
+          0.9329
+        ]
+      },
+      "elapsed_sec": 5232.38
+    }
+  },
+  "total_elapsed_sec": 21924.33,
+  "results_json_gz_sha256": "b90292e2622e1037de98f6457fa97e6a09cb35d892051ff9f3e378bb3278f3c3"
+}

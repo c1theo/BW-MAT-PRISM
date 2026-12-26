@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "BW-MAT-PRISM: Strictly Inside-Fold Composition-Only Multi-Paradigm Ensemble on LBNL Matbench v0.1"
+message: "If you use this software or benchmark results, please cite it using these metadata."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+repository-code: "https://github.com/c1theo/BW-MAT-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-26"
+keywords:
+  - materials-science
+  - matbench
+  - composition-based-prediction
+  - tabular-foundation-models
+  - quantile-regression-forests
+  - kernel-methods
